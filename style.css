@@ -1,0 +1,99 @@
+html, body {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+}
+
+p{
+    margin: 0;
+}
+
+.mainView{
+    width: 100%;
+    background-image: url(./public/bg.png);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 0px 0px 0px;
+    
+}
+
+img {
+    width: 100px;
+    margin: 0px;
+}
+
+.arms{
+    position: relative;
+    top: 4px;
+}
+
+.logo{
+    align-self: flex-start;
+    margin-left: 60px;
+}
+
+.underMainView{
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    gap: 20px;
+    
+}
+
+.upperLayer{
+    display: flex;
+    gap: 10px;
+    font-family: "Alfa Slab One", serif;
+    align-items: center;
+    justify-content: center;
+}
+
+.pizzaPreview{
+    display: flex;
+    gap: 20px;
+}
+
+.lowerLayer{
+    display: flex;
+    justify-content: center;
+    font-family: "Alfa Slab One", serif;
+    color: red;
+    font-size: 10px;
+
+}
+
+.row img{
+    width: 200px;
+}
+
+.PreviewText{
+    font-family: "Alfa Slab One", serif;
+    color: red;
+}
+
+.outroText{
+    font-family: "Alfa Slab One", serif;
+    color: red;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.outro{
+    width: 100%;
+    height: 40px;
+    background-image: url(./public/bg.png);
+    display: flex;
+    align-items: center;
+    font-family: "Alfa Slab One", serif;
+    color:white;
+    font-size: 12px;
+    
+}
+
